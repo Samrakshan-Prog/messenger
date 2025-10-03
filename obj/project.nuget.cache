@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "BKXMER4ILfk=",
+  "success": true,
+  "projectFilePath": "D:\\messaging-app\\chat-signalr\\chatapp\\ChatSignalR.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\raksh\\.nuget\\packages\\microsoft.aspnetcore.connections.abstractions\\6.0.7\\microsoft.aspnetcore.connections.abstractions.6.0.7.nupkg.sha512",
+    "C:\\Users\\raksh\\.nuget\\packages\\microsoft.aspnetcore.signalr.common\\6.0.7\\microsoft.aspnetcore.signalr.common.6.0.7.nupkg.sha512",
+    "C:\\Users\\raksh\\.nuget\\packages\\microsoft.extensions.apidescription.server\\3.0.0\\microsoft.extensions.apidescription.server.3.0.0.nupkg.sha512",
+    "C:\\Users\\raksh\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\6.0.0\\microsoft.extensions.dependencyinjection.abstractions.6.0.0.nupkg.sha512",
+    "C:\\Users\\raksh\\.nuget\\packages\\microsoft.extensions.features\\6.0.7\\microsoft.extensions.features.6.0.7.nupkg.sha512",
+    "C:\\Users\\raksh\\.nuget\\packages\\microsoft.extensions.options\\6.0.0\\microsoft.extensions.options.6.0.0.nupkg.sha512",
+    "C:\\Users\\raksh\\.nuget\\packages\\microsoft.extensions.primitives\\6.0.0\\microsoft.extensions.primitives.6.0.0.nupkg.sha512",
+    "C:\\Users\\raksh\\.nuget\\packages\\microsoft.openapi\\1.2.3\\microsoft.openapi.1.2.3.nupkg.sha512",
+    "C:\\Users\\raksh\\.nuget\\packages\\swashbuckle.aspnetcore\\6.2.3\\swashbuckle.aspnetcore.6.2.3.nupkg.sha512",
+    "C:\\Users\\raksh\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\6.2.3\\swashbuckle.aspnetcore.swagger.6.2.3.nupkg.sha512",
+    "C:\\Users\\raksh\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\6.2.3\\swashbuckle.aspnetcore.swaggergen.6.2.3.nupkg.sha512",
+    "C:\\Users\\raksh\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\6.2.3\\swashbuckle.aspnetcore.swaggerui.6.2.3.nupkg.sha512",
+    "C:\\Users\\raksh\\.nuget\\packages\\system.io.pipelines\\6.0.3\\system.io.pipelines.6.0.3.nupkg.sha512",
+    "C:\\Users\\raksh\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.0.0\\system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
